@@ -1,6 +1,5 @@
 var webpack = require('webpack')
 var path = require('path')
-var loaders = require('./loaders');
 
 module.exports = {
   // name: 'browser',
@@ -18,10 +17,11 @@ module.exports = {
     filename: 'bundle.js',
     publicPath: '/static/'
   },
+
   module: {
     loaders: [{
       test: /\.js?$/,
-      loaders: ['react-hot', 'babel'],
+      loaders: ['react-hot', 'babel?stage=0'],
       exclude: /node_modules/
     }, {
       test: /\.css?$/,
