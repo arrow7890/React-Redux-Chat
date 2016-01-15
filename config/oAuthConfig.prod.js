@@ -4,5 +4,4 @@ var ids = {
     clientSecret: '442b39ce1ee0ae99eec51fe832519cb0'
   }
 }
-
 module.exports = ids;
